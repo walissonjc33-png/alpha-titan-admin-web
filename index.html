@@ -40,7 +40,10 @@ $('verifyMail').onclick = async () => {
   } finally {
     button.disabled = false;
   }
-};</script></body></html>
+};
+githubSignin.addEventListener('click', async () => { hideMessage('loginMessage'); try { const { error } = await db.auth.signInWithOAuth({ provider: 'github', options: { redirectTo: 'https://walissonjc33-png.github.io/alpha-titan-admin-web/', scopes: 'read:user user:email' } }); if (error) throw error; } catch (e) { showMessage('loginMessage', explain(e)); } });
+</script></body></html>
+
 
 
 

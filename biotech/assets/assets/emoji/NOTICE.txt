@@ -1,0 +1,2 @@
+Os ícones coloridos deste diretório foram rasterizados a partir do conjunto Noto Color Emoji.
+O patch não distribui arquivos de fonte.

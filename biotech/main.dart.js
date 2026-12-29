@@ -86759,39 +86759,39 @@ a2=A.G(a2).ax
 s=a2.rx
 a2=s==null?a2.k3:s}c.push(new A.aC(A.ah(A.a([a1,B.ev,A.ae(A.h("O backend atual fornece treinos conclu\xeddos/recuperados em 7 e 30 dias e solicita\xe7\xf5es pendentes. Ele n\xe3o registra presen\xe7a de aula, s\xe9ries parcialmente conclu\xeddas nem uma prescri\xe7\xe3o semanal suficiente para chamar um treino de atrasado. Estagna\xe7\xe3o e regress\xe3o exigem o hist\xf3rico individual do Alpha Progress. Esses casos n\xe3o s\xe3o inferidos aqui.",a0,a0,a0,a0,A.ag(a0,a0,a2,a0,a0,a0,a0,a0,a0,a0,a0,11,a0,a0,a0,a0,a0,!0,a0,a0,a0,a0,a0,a0,a0,a0),a0,a0,a0),1)],r),B.m,B.f,B.j,0,a0),B.abf,B.v,!1,a0,a0))
 return A.J(c,B.m,B.f,B.j,0,B.k)},
-aNP(a,b,c,d,e,f){var s,r,q,p,o,n=this,m=null,l="attention",k=A.a([],t.Tp),j=n.ch
-j=j==null?m:j.f
-if(j!=null)B.b.u(k,j)
-B.b.aF(k,new A.bqe())
-j=""+e
+aNP(a,b,c,d,e,f){var s,r,q,p,o,n=this,m=null,l="Sem treino \xb7 7d",k="attention",j=A.a([],t.Tp),i=n.ch
+i=i==null?m:i.f
+if(i!=null)B.b.u(j,i)
+B.b.aF(j,new A.bqe())
+i=""+e
 s=n.k3
 r=A.fB(m,m,m,new A.ae0(a,c,s?B.fJ:B.b9,m),B.brf)
-q=A.h(j,m,m,m,m,B.W6,m,m,m)
+q=A.h(i,m,m,m,m,B.W6,m,m,m)
 if(s)s=B.R
 else{s=n.c
 s.toString
 s=A.G(s).ax
 p=s.rx
 s=p==null?s.k3:p}p=t.p
-j=n.WS(A.ah(A.a([A.aM(A.bo(m,m,m,A.em(B.J,A.a([r,A.J(A.a([q,A.h("alunos",m,m,m,m,A.ag(m,m,s,m,m,m,m,m,m,m,m,11,m,m,m,m,m,!0,m,m,m,m,m,m,m,m),m,m,m)],p),B.l,B.f,B.P,0,B.k)],p),B.o,B.bq,m),!1,m,m,m,!1,m,!1,m,m,m,m,m,m,m,m,m,m,""+a+" alunos com treino registrado e "+c+" sem registro recente, de "+j+" alunos",m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,B.C,m),138,138),B.bR,A.ae(A.J(A.a([n.acg(B.uh,a,"active","Registro recente",e),n.acg(B.ok,c,l,"Sem registro \xb7 7d",e)],p),B.l,B.db,B.j,0,B.k),1)],p),B.l,B.f,B.j,0,m),"Carteira \xb7 \xfaltimos 7 dias","Status de treino")
-if(k.length===0){k=n.CW
-if(k==null)k="A s\xe9rie di\xe1ria ainda n\xe3o est\xe1 dispon\xedvel."
+i=n.WS(A.ah(A.a([A.aM(A.bo(m,m,m,A.em(B.J,A.a([r,A.J(A.a([q,A.h("alunos",m,m,m,m,A.ag(m,m,s,m,m,m,m,m,m,m,m,11,m,m,m,m,m,!0,m,m,m,m,m,m,m,m),m,m,m)],p),B.l,B.f,B.P,0,B.k)],p),B.o,B.bq,m),!1,m,m,m,!1,m,!1,m,m,m,m,m,m,m,m,m,m,""+a+" alunos com treino registrado e "+c+" sem registro recente, de "+i+" alunos",m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,B.C,m),138,138),B.bR,A.ae(A.J(A.a([n.acg(B.uh,a,"active","Com registro \xb7 7d",e),n.acg(B.ok,c,k,l,e)],p),B.l,B.db,B.j,0,B.k),1)],p),B.l,B.f,B.j,0,m),"Carteira \xb7 \xfaltimos 7 dias","Status de treino")
+if(j.length===0){j=n.CW
+if(j==null)j="A s\xe9rie di\xe1ria ainda n\xe3o est\xe1 dispon\xedvel."
 s=n.k3
 if(s)s=B.R
 else{s=n.c
 s.toString
 s=A.G(s).ax
 r=s.rx
-s=r==null?s.k3:r}s=A.cP(A.h(k,m,m,m,m,A.ag(m,m,s,m,m,m,m,m,m,m,m,12,m,m,m,m,m,!0,m,m,m,m,m,m,m,m),B.ax,m,m),m,m)
-k=s}else{s=n.k3
+s=r==null?s.k3:r}s=A.cP(A.h(j,m,m,m,m,A.ag(m,m,s,m,m,m,m,m,m,m,m,12,m,m,m,m,m,!0,m,m,m,m,m,m,m,m),B.ax,m,m),m,m)
+j=s}else{s=n.k3
 r=s?B.fJ:B.b9
 if(s)s=B.R
 else{s=n.c
 s.toString
 s=A.G(s).ax
 q=s.rx
-s=q==null?s.k3:q}s=A.bo(m,m,m,A.fB(B.n5,m,m,new A.a7E(k,r,s,m),B.a6),!1,m,m,m,!1,m,!1,m,m,m,m,m,m,m,m,m,m,"Gr\xe1fico de linha de ader\xeancia di\xe1ria",m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,B.C,m)
-k=s}k=A.a([A.ae(k,1)],p)
+s=q==null?s.k3:q}s=A.bo(m,m,m,A.fB(B.n5,m,m,new A.a7E(j,r,s,m),B.a6),!1,m,m,m,!1,m,!1,m,m,m,m,m,m,m,m,m,m,"Gr\xe1fico de linha de ader\xeancia di\xe1ria",m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,m,B.C,m)
+j=s}j=A.a([A.ae(j,1)],p)
 s=n.ch
 if(s!=null){r=s.a
 q=r===0
@@ -86803,11 +86803,11 @@ else{r=n.c
 r.toString
 r=A.G(r).ax
 q=r.rx
-r=q==null?r.k3:q}B.b.u(k,A.a([B.aS,A.ah(A.a([o,A.h("30 dias  "+s+"%",m,m,m,m,A.ag(m,m,r,m,m,m,m,m,m,m,m,11,m,m,B.a8,m,m,!0,m,m,m,m,m,m,m,m),m,m,m)],p),B.l,B.f,B.j,0,m)],p))}k=n.WS(A.J(k,B.l,B.f,B.j,0,B.k),"Percentual di\xe1rio \xb7 \xfaltimos 7 dias","Evolu\xe7\xe3o de ader\xeancia")
-s=A.a([n.Ln(B.ok,c,l,B.FN,"Sem registro de treino \xb7 7d",e),n.Ln(B.CZ,d,"requests",B.m8,"Solicita\xe7\xe3o pendente",e)],p)
-if(n.gdi())s.push(n.Ln(B.ub,f,"unassigned",B.pk,"Sem Personal atribu\xeddo",e))
-s.push(n.Ln(B.Dl,b,"insufficient",B.FH,"Sem registros \xb7 30d",e))
-return A.dW(new A.bqf(A.a([j,k,n.WS(A.J(s,B.l,B.f,B.j,0,B.k),"Sinais dispon\xedveis no backend","Pontos para revisar")],p)))},
+r=q==null?r.k3:q}B.b.u(j,A.a([B.aS,A.ah(A.a([o,A.h("30 dias  "+s+"%",m,m,m,m,A.ag(m,m,r,m,m,m,m,m,m,m,m,11,m,m,B.a8,m,m,!0,m,m,m,m,m,m,m,m),m,m,m)],p),B.l,B.f,B.j,0,m)],p))}j=n.WS(A.J(j,B.l,B.f,B.j,0,B.k),"Percentual di\xe1rio \xb7 \xfaltimos 7 dias","Evolu\xe7\xe3o de ader\xeancia")
+s=A.a([n.Ln(B.ok,c,k,B.FN,l,e),n.Ln(B.CZ,d,"requests",B.m8,"Pedido pendente",e)],p)
+if(n.gdi())s.push(n.Ln(B.ub,f,"unassigned",B.pk,"Sem Personal",e))
+s.push(n.Ln(B.Dl,b,"insufficient",B.FH,"Sem treino \xb7 30d",e))
+return A.dW(new A.bqf(A.a([i,j,n.WS(A.J(s,B.l,B.f,B.j,0,B.k),"Sinais dispon\xedveis no backend","Pontos para revisar")],p)))},
 WS(a,b,c){var s,r=null,q=A.h(c,r,r,r,r,B.ay,r,r,r),p=this.k3
 if(p)p=B.R
 else{p=this.c
@@ -87950,7 +87950,7 @@ return this.a.p2=s},
 $S:0}
 A.bqo.prototype={
 $2(a,b){var s,r,q,p,o,n=this,m=null,l=b.b
-if(l>=1050)s=4
+if(l>=900)s=3
 else s=l>=620?2:1
 r=(l-(s-1)*10)/s
 l=n.b

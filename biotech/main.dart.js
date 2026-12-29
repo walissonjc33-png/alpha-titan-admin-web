@@ -87972,7 +87972,7 @@ $2(a,b){return a.a.a0(0,b.a)},
 $S:605}
 A.bqf.prototype={
 $2(a,b){var s,r,q,p,o=b.b
-if(o>=1120)s=3
+if(o>=900)s=3
 else s=o>=720?2:1
 r=(o-(s-1)*12)/s
 o=A.a([],t.p)

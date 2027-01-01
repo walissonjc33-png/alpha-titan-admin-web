@@ -130,13 +130,17 @@
   </script>
 
   <script>
+    // The BioTech site previously shipped with a Flutter service worker.
+    // Remove only an old worker registered for this app's path before loading
+    // Flutter, so a browser cannot keep serving an older dashboard bundle.
     (async () => {
       if (!('serviceWorker' in navigator)) {
         const bootstrap = document.createElement('script');
-        bootstrap.src = 'flutter_bootstrap.js?v=biotech-dashboard-separation';
+        bootstrap.src = 'flutter_bootstrap.js';
         document.body.appendChild(bootstrap);
         return;
       }
+
       const appPath = new URL('.', document.baseURI).pathname;
       const registrations = await navigator.serviceWorker.getRegistrations();
       const appRegistrations = registrations.filter((registration) =>
@@ -146,6 +150,7 @@
       if (appRegistrations.length > 0) {
         await Promise.all(appRegistrations.map((registration) => registration.unregister()));
       }
+
       if (hadController && !sessionStorage.getItem('biotech-worker-refresh')) {
         sessionStorage.setItem('biotech-worker-refresh', '1');
         window.location.replace(window.location.href);

@@ -129,6 +129,33 @@
     }, { once: true });
   </script>
 
-  <script src="flutter_bootstrap.js" async></script>
+  <script>
+    (async () => {
+      if (!('serviceWorker' in navigator)) {
+        const bootstrap = document.createElement('script');
+        bootstrap.src = 'flutter_bootstrap.js?v=biotech-dashboard-separation';
+        document.body.appendChild(bootstrap);
+        return;
+      }
+      const appPath = new URL('.', document.baseURI).pathname;
+      const registrations = await navigator.serviceWorker.getRegistrations();
+      const appRegistrations = registrations.filter((registration) =>
+        new URL(registration.scope).pathname.startsWith(appPath)
+      );
+      const hadController = Boolean(navigator.serviceWorker.controller);
+      if (appRegistrations.length > 0) {
+        await Promise.all(appRegistrations.map((registration) => registration.unregister()));
+      }
+      if (hadController && !sessionStorage.getItem('biotech-worker-refresh')) {
+        sessionStorage.setItem('biotech-worker-refresh', '1');
+        window.location.replace(window.location.href);
+        return;
+      }
+      sessionStorage.removeItem('biotech-worker-refresh');
+      const bootstrap = document.createElement('script');
+      bootstrap.src = 'flutter_bootstrap.js?v=biotech-dashboard-separation';
+      document.body.appendChild(bootstrap);
+    })();
+  </script>
 </body>
 </html>
